@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>财务工作平台 · 经营管理版</title>
+<meta name="description" content="面向国企财务负责人的离线经营分析与财务工作台：一利五率、预算、报销、应收账龄、现金流、研发投入、运营分析与税务测算">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand">财务工作平台<small>FINANCE WORKBENCH</small></div>
+    <nav id="nav"></nav>
+    <div class="side-foot">数据保存在本机浏览器<br>请定期使用「备份数据」留存</div>
+  </aside>
+  <main>
+    <div class="topbar">
+      <div>
+        <h1 id="pageTitle">经营驾驶舱</h1>
+        <div class="sub" id="pageSub"></div>
+      </div>
+      <div class="spacer"></div>
+      <div class="row">
+        <span style="font-size:12px;color:#6b7b8d">会计年度</span>
+        <select id="yearSel" style="border:1px solid #d7dfea;border-radius:7px;padding:6px 9px;font-size:13px;background:#fff;font-family:inherit"></select>
+        <button class="btn" data-act="backup">备份数据</button>
+      </div>
+    </div>
+    <div class="view" id="view"></div>
+  </main>
+</div>
+<input type="file" id="importFile" accept=".json,application/json" hidden>
+<script src="js/core.js"></script>
+<script src="js/views1.js"></script>
+<script src="js/views2.js"></script>
+<script src="js/views3.js"></script>
+</body>
+</html>
